@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Restaurant Menu</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <h1>Adrian’s Bistro 🍽️</h1>
+
+    <div class="buttons">
+        <button onclick="filterMenu('all')">All</button>
+        <button onclick="filterMenu('breakfast')">Breakfast</button>
+        <button onclick="filterMenu('lunch')">Lunch</button>
+        <button onclick="filterMenu('dinner')">Dinner</button>
+    </div>
+
+    <div id="menu" class="menu-container">
+        <div class="item breakfast">🥞 Pancakes</div>
+        <div class="item breakfast">🍳 Omelette</div>
+        <div class="item lunch">🥗 Caesar Salad</div>
+        <div class="item lunch">🍔 Cheeseburger</div>
+        <div class="item dinner">🍝 Pasta</div>
+        <div class="item dinner">🥩 Steak</div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
